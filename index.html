@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="王静怡的个人简历博客，展示个人信息、项目案例、联系方式、能力介绍和留言板">
+    <meta name="keywords" content="王静怡,个人简历,博客,前端开发,人工智能,粉色风格">
+    <title>王静怡的个人简历博客</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>王静怡的博客</h1>
+            </div>
+            
+            <!-- 桌面导航 -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">项目案例</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">联系方式</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">能力介绍</a></li>
+                <li class="nav-item"><a href="#message" class="nav-link">留言板</a></li>
+            </ul>
+            
+            <!-- 汉堡按钮 -->
+            <button class="hamburger" aria-label="菜单按钮">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 第一页：首页 - 个人简历 -->
+    <section id="home" class="page-section home-section">
+        <div class="page-content">
+            <div class="profile-header">
+                <div class="profile-image">
+                    <!-- 替换头像：修改src属性 -->
+                    <img src="照片 (2).jpg" alt="王静怡">
+                    <div class="image-ring"></div>
+                </div>
+                <div class="profile-info">
+                    <h2 class="name">王静怡</h2>
+                    <h3 class="school">重庆安防职业学院</h3>
+                    <h4 class="major">人工智能技术应用</h4>
+                    <div class="divider"></div>
+                </div>
+            </div>
+            <div class="resume-section">
+                <div class="resume-title">
+                    <span class="title-icon">📝</span>
+                    <span>个人简历</span>
+                </div>
+                <div class="resume-content">
+                    <p>我是重庆安防职业学院人工智能专业大一学生，刚接触Web前端开发半年，通过网课和教材自学了HTML和CSS基础，能独立完成静态页面的布局和样式设计。</p>
+                    <p>报名参加了学校的Web前端设计大赛，以火影为主题做了静态展示页面，这是我第一次将所学知识应用到实际项目中。</p>
+                    <p>目前正在学习JavaScript基础，希望能逐步掌握交互开发，未来想成为一名能做出炫酷效果的前端工程师，也期待能和更多同好交流学习。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第二页：项目案例 -->
+    <section id="projects" class="page-section projects-section">
+        <div class="page-content">
+            <h2 class="page-title">📁 项目案例</h2>
+            
+            <div class="project-grid">
+                <!-- 火影忍者项目 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <!-- 替换图片：修改src属性 -->
+                        <img src="主页.png" alt="火影忍者项目">
+                        <div class="project-overlay">
+                            <span class="view-btn">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>火影忍者主题网站</h3>
+                        <p>学校Web前端设计大赛作品，以火影为主题的网页</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>游戏页面</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 无畏契约项目 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <!-- 替换图片：修改src属性 -->
+                        <img src="无畏契约.png" alt="无畏契约项目">
+                        <div class="project-overlay">
+                            <span class="view-btn">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>无畏契约主题页面</h3>
+                        <p>个人练习作品，无畏契约游戏主题页面</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>响应式</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 表格展示 -->
+            <div class="data-section">
+                <div class="data-title">📊 项目技能表格</div>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>项目名称</th>
+                                <th>技术栈</th>
+                                <th>完成时间</th>
+                                <th>项目类型</th>
+                                <th>状态</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>火影忍者主题网站</td>
+                                <td>HTML + CSS</td>
+                                <td>2025年</td>
+                                <td>比赛作品</td>
+                                <td><span class="status completed">已完成</span></td>
+                            </tr>
+                            <tr>
+                                <td>无畏契约主题页面</td>
+                                <td>HTML + CSS</td>
+                                <td>2025年</td>
+                                <td>课堂练习</td>
+                                <td><span class="status completed">已完成</span></td>
+                            </tr>
+                            <tr>
+                                <td>表格课上作业</td>
+                                <td>HTML + CSS</td>
+                                <td>2025年</td>
+                                <td>课堂练习</td>
+                                <td><span class="status completed">已完成</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+    <!-- 第三页：联系方式 -->
+    <section id="contact" class="page-section contact-section">
+        <div class="page-content">
+            <h2 class="page-title">📞 联系方式</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h3>电话号码</h3>
+                        <p class="contact-value">13131829106</p>
+                        <span class="contact-label">随时可以联系</span>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h3>电子邮箱</h3>
+                        <p class="contact-value">197818675@qq.com</p>
+                        <span class="contact-label">欢迎发送邮件</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-message">
+                <p>期待与您的交流与合作！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第四页：能力介绍 -->
+    <section id="skills" class="page-section skills-section">
+        <div class="page-content">
+            <h2 class="page-title">💪 能力介绍</h2>
+            
+            <div class="skills-container">
+                <div class="skills-visual">
+                    <div class="skill-chart">
+                        <div class="chart-center">
+                            <span class="chart-value">70%</span>
+                            <span class="chart-label">综合能力</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">40%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" style="width: 40%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">响应式设计</span>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" style="width: 65%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">UI设计</span>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="advantages-section">
+                <h3 class="advantages-title">✨ 个人优势</h3>
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <i>📚</i>
+                        <span>自学能力强</span>
+                    </div>
+                    <div class="advantage-item">
+                        <i>💡</i>
+                        <span>创造力丰富</span>
+                    </div>
+                    <div class="advantage-item">
+                        <i>🎯</i>
+                        <span>目标明确</span>
+                    </div>
+                    <div class="advantage-item">
+                        <i>🤝</i>
+                        <span>团队协作</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第五页：留言板 -->
+    <section id="message" class="page-section message-section">
+        <div class="page-content">
+            <h2 class="page-title">💬 留言板</h2>
+            
+            <form class="message-form">
+                <div class="form-row-grid">
+                    <div class="form-group">
+                        <label for="name">姓名：</label>
+                        <input type="text" id="name" placeholder="请输入您的姓名" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="gender">性别：</label>
+                        <select id="gender" required>
+                            <option value="">请选择</option>
+                            <option value="male">男</option>
+                            <option value="female">女</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">手机号：</label>
+                        <input type="tel" id="phone" placeholder="请输入您的手机号" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">电子邮箱：</label>
+                        <input type="email" id="email" placeholder="请输入您的电子邮箱" required>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="content">留言内容：</label>
+                    <textarea id="content" rows="5" placeholder="请输入您的留言内容" required></textarea>
+                </div>
+                
+                <div class="form-actions-center">
+                    <button type="submit" class="submit-btn">
+                        <span>提交留言</span>
+                        <i>→</i>
+                    </button>
+                </div>
+            </form>
+            
+            <!-- 返回顶部按钮 -->
+            <button class="back-to-top" aria-label="返回顶部" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <span>↑</span>
+                <p>回顶部</p>
+            </button>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 王静怡的个人博客 | 用心记录大学生活 💕</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 汉堡按钮功能
+        const hamburger = document.querySelector(".hamburger");
+        const navMenu = document.querySelector(".nav-menu");
+        
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navMenu.classList.toggle("active");
+        });
+        
+        // 点击导航链接关闭菜单
+        document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", () => {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+        }));
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
